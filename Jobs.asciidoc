@@ -2,7 +2,7 @@
 
 Please apply via http://www.linkedin.com/jobs2/view/11544364?ref=neotech[LinkedIn].
 
-Currently open positions in Malmö, Sweden only
+Currently open positions in Malmö, Sweden only (you can commute, e.g. from Copenhagen)
 
 Here at http://neotechnology.com[Neo Technology], makers of the world’s leading graph database http://neo4j.org[Neo4j], we’re looking for software engineers with a passion for computing science. If you’re a recent graduate with a Bachelor’s or Master’s degree in Computing Science (or similar) or have up to 3 years of software development experience under your belt, and if you enjoy data structures, algorithms, concurrent programming and want to help grow Neo4j into the world’s leading database then we should talk.
 
