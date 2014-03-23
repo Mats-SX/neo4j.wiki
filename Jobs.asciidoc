@@ -4,11 +4,26 @@ Please apply via http://www.linkedin.com/jobs2/view/11544364?ref=neotech[LinkedI
 
 Currently open positions in Malmö, Sweden only (you can commute, e.g. from Copenhagen)
 
+image:http://www.eurovisionfamily.tv/save-files/user-images/resizes/23/59/19/5d/6c/3d/75/6f/06/92/36/ce/2c/30/5a/d9/swedish-flag-again.jpg[alt="Swedish Flag",width="200"]
+
 ----
-MATCH (you:Developer)-
-(Neo4j)-[:MADE_WITH_LOVE_IN]->(Malmö)
+MATCH (you:Developer)-[:HAS_EXP]->(exp:Experience)
+(you)-[:HAS_SKILL|HAS_INTEREST]->(s:Skill)
+WHERE s.skill in ['data structures','algorithms','concurrent programming']
+  AND exp.exp IN ['Bachelor CS','Master CS','3 years software development']
+WITH you
+MATCH (team:Team)-[:WORKS_AT]->(Neo4j HQ)-[:IN]->(Malmö)-[:IN]->(Oresund)-[:IN]->(Sweden)
+WHERE (team)-[:LIKES]->(you)
+RETURN you
 ----
 
+We're looking for a:
+
+- Software Developer
+- Software Developer
+- Frontend Developer
+- Q&A Engineer
+ 
 Here at http://neotechnology.com[Neo Technology], makers of the world’s leading graph database http://neo4j.org[Neo4j], we’re looking for software engineers with a passion for computing science. If you’re a recent graduate with a Bachelor’s or Master’s degree in Computing Science (or similar) or have up to 3 years of software development experience under your belt, and if you enjoy data structures, algorithms, concurrent programming and want to help grow Neo4j into the world’s leading database then we should talk.
 
 As a software engineer at Neo Technology you’ll be working in the core of Neo4j. Based at our https://goo.gl/maps/mz3a1[engineering HQ in Malmö, Sweden], and with an https://github.com/orgs/neo4j/members[exceptional international team] that stretches from New Zealand to Silicon Valley you’ll be working with some of the smartest, most varied and fun people in the industry.
