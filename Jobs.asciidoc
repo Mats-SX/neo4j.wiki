@@ -26,7 +26,7 @@ We're looking for a:
  
 Here at http://neotechnology.com[Neo Technology], makers of the world’s leading graph database http://neo4j.org[Neo4j], we’re looking for software engineers with a passion for computing science. If you’re a recent graduate with a Bachelor’s or Master’s degree in Computing Science (or similar) or have up to 3 years of software development experience under your belt, and if you enjoy data structures, algorithms, concurrent programming and want to help grow Neo4j into the world’s leading database then we should talk.
 
-As a software engineer at Neo Technology you’ll be working in the core of Neo4j. Based at our https://goo.gl/maps/mz3a1[engineering HQ in Malmö, Sweden], and with an https://github.com/orgs/neo4j/members[exceptional international team] that stretches from New Zealand to Silicon Valley you’ll be working with some of the smartest, most varied and fun people in the industry.
+As a software engineer at Neo Technology you’ll be working in the core of Neo4j. Based at our https://goo.gl/maps/mz3a1[engineering HQ in Malmö, Sweden], and with an exceptional international team that stretches from New Zealand to Silicon Valley you’ll be working with some of the smartest, most varied and fun people in the industry.
 
 ++++
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2253.4740681833205!2d12.994036849999992!3d55.61116639999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4653a3f88fcb575b%3A0x258f6dde97c9cb49!2sMinc+I+Sverige+AB!5e0!3m2!1sen!2s!4v1395600222595" width="400" height="300" frameborder="0" style="border:0"></iframe>
@@ -37,7 +37,7 @@ If this sounds like you, then get in touch and tell us about yourself.
 You’ll bring top-notch understanding of data structures, algorithms, concurrent programming and distributed systems.
 
 You’ll also bring a sense of unrivaled curiosity and an urge to solve real research problems.
-We’ll work with you on techniques like Test-Driven Development, pair programming and mechanical sympathy while tackling on some of the most fascinating and challenging aspects of database research and development. We’re an open source company, and so you’ll be working on GitHub alongside some awesome open source contributors.
+We’ll work with you on techniques like test-driven-development, pair programming and mechanical sympathy while tackling on some of the most fascinating and challenging aspects of database research and development. We’re an open source company, and so you’ll be working on http://github.com/neo4j[GitHub] alongside some awesome https://github.com/orgs/neo4j/members[open source contributors].
 
 You’ll be coding mostly in Java (with a little JavaScript and Scala) so reasonable fluency in Java is a must.
 
