@@ -7,8 +7,7 @@ Currently open positions in Malmö, Sweden only (you can commute, e.g. from Cope
 image:http://www.eurovisionfamily.tv/save-files/user-images/resizes/23/59/19/5d/6c/3d/75/6f/06/92/36/ce/2c/30/5a/d9/swedish-flag-again.jpg[alt="Swedish Flag",width="200"]
 
 ----
-MATCH (you:Developer)-[:HAS_EXP]->(exp:Experience)
-(you)-[:HAS_SKILL|HAS_INTEREST]->(s:Skill)
+MATCH (you:Developer)-[:HAS_EXP]->(exp:Experience), (you)-[:HAS_SKILL|HAS_INTEREST]->(s:Skill)
 WHERE s.skill in ['data structures','algorithms','concurrent programming']
   AND exp.exp IN ['Bachelor CS','Master CS','3 years software development']
 WITH you
