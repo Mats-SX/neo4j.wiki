@@ -1,8 +1,20 @@
-== We ARE looking for YOU  in lovely Malmö, Sweden
+== We ARE looking for YOU in lovely Malmö, Sweden
 
 Please apply via http://www.linkedin.com/jobs2/view/11544364?ref=neotech[LinkedIn].
 
-Currently open positions in Malmö, Sweden only (you can commute, e.g. from Copenhagen)
+Currently open positions for developers in Malmö, Sweden only (you can commute, e.g. from Copenhagen)
+
+For other positions, please see our http://neotechnology.com/jobs[official jobs page]:
+
+* Support Engineering Manager (US)
+* (Inside) Sales Executive (US, London)
+* Director of Demand Generation (US)
+* Enterprise Sales Executives Major Accounts (US)
+* Director of Alliances and Professional Services (US)
+* Data Scientist (US)
+* Pre-sales Engineer (US)
+
+=== Software Developer
 
 image:http://www.eurovisionfamily.tv/save-files/user-images/resizes/23/59/19/5d/6c/3d/75/6f/06/92/36/ce/2c/30/5a/d9/swedish-flag-again.jpg[alt="Swedish Flag",width="200"]
 
