@@ -4,16 +4,6 @@ Please apply via http://www.linkedin.com/jobs2/view/11544364?ref=neotech[LinkedI
 
 Currently open positions for developers in Malmö, Sweden only (you can commute, e.g. from Copenhagen)
 
-For other positions, please see our http://neotechnology.com/jobs[official jobs page]:
-
-* Support Engineering Manager (US)
-* (Inside) Sales Executive (US, London)
-* Director of Demand Generation (US)
-* Enterprise Sales Executives Major Accounts (US)
-* Director of Alliances and Professional Services (US)
-* Data Scientist (US)
-* Pre-sales Engineer (US)
-
 === Software Developer
 
 image:http://www.eurovisionfamily.tv/save-files/user-images/resizes/23/59/19/5d/6c/3d/75/6f/06/92/36/ce/2c/30/5a/d9/swedish-flag-again.jpg[alt="Swedish Flag",width="200"]
@@ -53,3 +43,16 @@ We’ll work with you on techniques like test-driven-development, pair programmi
 You’ll be coding mostly in Java (with a little JavaScript and Scala) so reasonable fluency in Java is a must.
 
 You’ll need a warm and fun attitude and a sense of exploration since Neo4j is going places no software has gone before, and it’s going to be a thrilling ride.
+
+
+=== Other Positions
+
+For other positions, please see our http://neotechnology.com/jobs[official jobs page]:
+
+* Support Engineering Manager (US)
+* (Inside) Sales Executive (US, London)
+* Director of Demand Generation (US)
+* Enterprise Sales Executives Major Accounts (US)
+* Director of Alliances and Professional Services (US)
+* Data Scientist (US)
+* Pre-sales Engineer (US)
