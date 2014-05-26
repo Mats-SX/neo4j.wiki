@@ -6,7 +6,7 @@ Currently open positions for developers in Malmö, Sweden only (you can commute,
 
 === Software Developer
 
-image:http://www.eurovisionfamily.tv/save-files/user-images/resizes/23/59/19/5d/6c/3d/75/6f/06/92/36/ce/2c/30/5a/d9/swedish-flag-again.jpg[alt="Swedish Flag",width="200"]
+image:http://image.spreadshirt.com/image-server/image/design/3022674/type/png/width/280/height/280[alt="Swedish Flag",width="200"]
 
 ----
 MATCH (you:Developer)-[:HAS_EXP]->(exp:Experience), (you)-[:HAS_SKILL|HAS_INTEREST]->(s:Skill)
