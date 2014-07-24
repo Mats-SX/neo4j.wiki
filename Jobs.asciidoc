@@ -1,7 +1,7 @@
 == We ARE looking for YOU in lovely Malmö, Sweden
 
 Please apply via https://www.linkedin.com/jobs2/view/13457323?ref=neotech[LinkedIn].
-test privileges
+
 Currently open positions for developers in Malmö, Sweden only (you can commute, e.g. from Copenhagen)
 
 === Software Developer
