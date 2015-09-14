@@ -6,7 +6,7 @@ Currently open positions for developers in Malmö, Sweden only (you can commute,
 
 === Software Developer
 
-image:http://image.spreadshirt.com/image-server/image/design/3022674/type/png/width/280/height/280[alt="Swedish Flag",width="200"]
+image:https://upload.wikimedia.org/wikipedia/commons/c/c9/Animated-Flag-Sweden.gif[alt="Swedish Flag",width="200"]
 
 ----
 MATCH (you:Developer)-[:HAS_EXP]->(exp:Experience), (you)-[:HAS_SKILL|HAS_INTEREST]->(s:Skill)
