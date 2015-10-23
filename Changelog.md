@@ -2,7 +2,7 @@ The Neo4j changelog is divided into different changelogs for different editions 
 
 Under development
 ----
-* [Neo4j 3.0]()
+* [Neo4j 3.0](https://github.com/neo4j/neo4j/wiki/Neo4j-3.0-changelogs)
 
 Latest releases
 ----
