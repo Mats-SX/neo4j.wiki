@@ -2,14 +2,14 @@
 ---------
 
 Cypher:
-o Improved performance for counting queries by utilizing the counts store
+* Improved performance for counting queries by utilizing the counts store
 
 2.3.0-RC1
 ---------
 
 Browser:
-o New drawer for :config settings
-o :play remote guides
-o Handle 403 responses from server
-o Add config to control outgoing connections
+* New drawer for :config settings
+* :play remote guides
+* Handle 403 responses from server
+* Add config to control outgoing connections
   (feature only active in Enterprise Edition)
