@@ -14,7 +14,7 @@ Latest releases
 
 Older releases
 ----
-* Neo4j 2.2
-* Neo4j 2.1
-* Neo4j 2.0
-* Neo4j 1.9
+* [Neo4j 2.2](https://github.com/neo4j/neo4j/wiki/Neo4j-2.2-changelogs)
+* [Neo4j 2.1](https://github.com/neo4j/neo4j/wiki/Neo4j-2.1-changelogs)
+* [Neo4j 2.0](https://github.com/neo4j/neo4j/wiki/Neo4j-2.0-changelogs)
+* [Neo4j 1.9](https://github.com/neo4j/neo4j/wiki/Neo4j-1.9-changelogs)
