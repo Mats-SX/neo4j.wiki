@@ -2,17 +2,17 @@ The Neo4j changelog is divided into different changelogs for different editions 
 
 Under development
 ----
-Neo4j 3.0
+* Neo4j 3.0
 
 Latest releases
 ----
-Neo4j 2.3 - Enterprise
-Neo4j 2.3 - Community
-Neo4j 2.3 - Advanced
+* Neo4j 2.3 - Enterprise
+* Neo4j 2.3 - Community
+* Neo4j 2.3 - Advanced
 
 Older releases
 ----
-Neo4j 2.2
-Neo4j 2.1
-Neo4j 2.0
-Neo4j 1.9
+* Neo4j 2.2
+* Neo4j 2.1
+* Neo4j 2.0
+* Neo4j 1.9
