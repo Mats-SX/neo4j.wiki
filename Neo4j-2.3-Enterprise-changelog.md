@@ -9,8 +9,7 @@ Browser:
   (feature only active in Enterprise Edition)
 
 Consistency-checker:
-* Redesign of record access pattern and added parallelization for faster and more scalable
-  consistency checker. The previous behaviour can still be had by adding --experimental=false
+* Redesign of record access pattern and added parallelization for faster and more scalable consistency checker. The previous behaviour can still be had by adding --experimental=false
 
 Cypher:
 * Fixed a MergeInto bug so that the direction of the relationship is considered when creating relationships
