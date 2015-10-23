@@ -1,15 +1,18 @@
-3.0.0-M01
----------
+The Neo4j changelog is divided into different changelogs for different editions and releases. You'll find relevant links to all of these resources on this index page.
 
-Cypher:
-* Improved performance for counting queries by utilizing the counts store
+Under development
+----
+Neo4j 3.0
 
-2.3.0-RC1
----------
+Latest releases
+----
+Neo4j 2.3 - Enterprise
+Neo4j 2.3 - Community
+Neo4j 2.3 - Advanced
 
-Browser:
-* New drawer for :config settings
-* :play remote guides
-* Handle 403 responses from server
-* Add config to control outgoing connections
-  (feature only active in Enterprise Edition)
+Older releases
+----
+Neo4j 2.2
+Neo4j 2.1
+Neo4j 2.0
+Neo4j 1.9
