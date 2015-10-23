@@ -1,1 +1,3 @@
 I wonder what good things could be put into this footer...
+
+![Neo4j logo](http://info.neo4j.com/rs/773-GON-065/images/neo4j_logo.png)
