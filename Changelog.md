@@ -2,11 +2,11 @@ The Neo4j changelog is divided into different changelogs for different editions 
 
 Under development
 ----
-* [Neo4j 3.0](https://github.com/neo4j/neo4j/wiki/Neo4j-2.3-Enterprise-changelog)
+* [Neo4j 3.0]()
 
 Latest releases
 ----
-* Neo4j 2.3 - Enterprise
+* [Neo4j 2.3 - Enterprise](https://github.com/neo4j/neo4j/wiki/Neo4j-2.3-Enterprise-changelog)
 * Neo4j 2.3 - Community
 * Neo4j 2.3 - Advanced
 
