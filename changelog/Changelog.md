@@ -4,18 +4,15 @@ Please note that all changes are forwarded into later releases (where applicable
 
 For reference on how to write a good changelog update, see the [[guidelines|Changelog-guidelines]].
 
-Under development
-----
+###Under development
 * [[Neo4j 3.0|Neo4j-3.0-changelog]]
 
-Latest releases
-----
+###Latest releases
 * [[Neo4j 2.3 - Enterprise|Neo4j-2.3-Enterprise-changelog]]
 * [[Neo4j 2.3 - Advanced|Neo4j-2.3-Advanced-changelog]]
 * [[Neo4j 2.3 - Community|Neo4j-2.3-Community-changelog]]
 
-Older releases
-----
+###Older releases
 * [[Neo4j 2.2|Neo4j-2.2-changelogs]]
 * [[Neo4j 2.1|Neo4j-2.1-changelogs]]
 * [[Neo4j 2.0|Neo4j-2.0-changelogs]]
