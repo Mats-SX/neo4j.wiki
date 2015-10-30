@@ -37,7 +37,7 @@ If this sounds like you, then get in touch and tell us about yourself.
 You’ll bring top-notch understanding of data structures, algorithms, concurrent programming and distributed systems.
 
 You’ll also bring a sense of unrivaled curiosity and an urge to solve real research problems.
-We’ll work with you on techniques like test-driven-development, pair programming and mechanical sympathy while tackling on some of the most fascinating and challenging aspects of database research and development. We’re an open source company, and so you’ll be working on http://github.com/neo4j[GitHub] alongside some awesome https://github.com/orgs/neo4j/members[open source contributors].
+We’ll work with you on techniques like test-driven-development, pair programming and mechanical sympathy while tackling on some of the most fascinating and challenging aspects of database research and development. We’re an open source company, and so you’ll be working on http://github.com/neo4j[GitHub] alongside some awesome https://github.com/orgs/neo4j/teams/neo4j-dev-team[open source contributors].
 
 You’ll be coding mostly in Java (with a little JavaScript and Scala) so reasonable fluency in Java is a must.
 
