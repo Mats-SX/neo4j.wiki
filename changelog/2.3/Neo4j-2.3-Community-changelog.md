@@ -1,17 +1,14 @@
-2.3.1
------
+###2.3.1
 
 Cypher:
 * Allow exists() to accept maps, enabling IS NOT NULL to work with LOAD CSV
 
-2.3.0
------
+###2.3.0
 
 Cypher:
 * Fixes #5653 - Reverted eagerness changes
 
-2.3.0-RC1
----------
+###2.3.0-RC1
 
 Browser:
 * New drawer for :config settings
@@ -48,6 +45,8 @@ Kernel:
 * Fix a bug that caused an incorrect page cache size to be reported when the `dump_configuration` setting was enabled.
 * Store files no longer have trailers in the end. They were an old artifact of how neo4j used to determine
   version of store and whether or not there was a clean shutdown. Now there are other mechanisms doing both those checks.
+* Default amount of memory dedicated to the page cache is set to 50%, down from 75% due to occasions of less than expected
+  memory available for the operating system and other services that might be used in a neo4j server.
 
 Server:
 * Client and transient errors cause transactions to be rolled back immediately,
@@ -63,8 +62,7 @@ Packaging:
 * Resolved Github Issue #5536: Added link documentation about the NEO4J_HOME variable
   in the online manual
 
-2.3.0-M03
----------
+###2.3.0-M03
 
 Cypher:
 * Allow arbitrary expressions for URL in LOAD CSV
@@ -122,8 +120,7 @@ Browser:
 * When disconnected from database, check for connection every two seconds
 * Show server edition on :play start frame
 
-2.3.0-M02
----------
+###2.3.0-M02
 
 Cypher:
 * Removed support for Cypher version 2.0 and 2.1, as announced
@@ -144,8 +141,7 @@ Browser:
 * Code view of Cypher request frames. It displays info about the frame requests
   made to the REST API.
 
-2.3.0-M01
----------
+###2.3.0-M01
 
 Cypher:
 * Added new warning mechanism. The first supported warning is generated for queries that contain a potentially

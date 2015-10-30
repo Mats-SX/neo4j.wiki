@@ -1,8 +1,11 @@
 The changelog statements are written in Markdown code, please see the [[GitHub Markdown help page|https://help.github.com/articles/markdown-basics/]] for a syntax overview.
 
 * The changelogs are divided between minor releases, and patch releases are separated by a headline each.
-  * Use five dashes for a headline.
+  * Use three hashes for a headline.
+  * Indicate which patch release of the previous minor release that is included in this release using six dashes after the headline.
+  (This is of course only known at release time and not during development of the current release.)
 * Each changelog statement should be one bullet point, and if applicable contain a link to a pull request in a sub-bullet point.
+  * If a change is specific to a certain minor release only, indicate this in a sub-bullet point.
 * Changelog statements are divided between different modules, and each module with changes in the relevant version should be headlined with a simple colon.
 * If a change is made to fix a reported GitHub issue, this should be indicated by linking the relevant issue in the changelog statement. 
 
@@ -12,7 +15,7 @@ All other changelog statements are assumed to exist in all three editions.
 See the example below for reference:
 
 ###2.3.4
-######Includes 2.2.6
+######Includes all changes from [[2.2.6|Fake-changelog#2.2.6]]
 Cypher:
 * A standard bugfix changelog statement
 * Fixes [#1234](broken-link) -- Summary of reported issue
@@ -23,6 +26,7 @@ Kernel:
 * Another standard bugfix changelog statement
 
 ###2.3.3
-#####Includes 2.2.4
+######Includes all changes from [[2.2.4|Fake-changelog#2.2.4]]
 Server:
-* Older changes, always included into the above
+* An older change
+  * This change does not apply to later minor releases

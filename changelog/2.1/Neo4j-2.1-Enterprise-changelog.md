@@ -1,5 +1,4 @@
-2.1.8
------
+###2.1.8
 Kernel:
 * Fixes an issue in the batch inserter, where writing multiple labels would not
   sort them correctly, and writing the same label twice could introduce
@@ -24,8 +23,17 @@ Consistency checker:
 Cypher:
 * Throw an exception when toInt() is used to parse a number too big to fit in 64 bits
 
-2.1.7
------
+Backup:
+* Add a "-gather-forensics" flag that will include the transaction log files in
+  the backup.
+
+HA:
+* Fixes an issue where store copying could get a NullPointerException when it was
+  cancelled, because it deleted the downloaded files too quickly.
+* Fixes an issue where creating a uniqueness constraint could race with a
+  violating transaction, and allow both transactions to commit.
+
+###2.1.7
 Kernel:
 * It is now possible to define the amount of memory to dedicate to
   mapping portions of the relationship type storage
@@ -52,8 +60,17 @@ Server:
 * Improves performance of JSON serialization by flushing
   buffers only on HTTP stream flushing
 
-2.1.6
------
+Backup:
+* Fixes bug where the backup process would result in stores
+  inappropriate for use as slave instances in HA clusters,
+  because of improper last txid information
+
+HA:
+* Slaves receiving IllegalEpochException will from now on
+  react to it by updating themselves to properly communicate
+  with the master
+
+###2.1.6
 Kernel:
 * Fixes issue with shutdown order for the store and the transaction log,
   which might result in record changes to not be applied in case of
@@ -75,8 +92,17 @@ Server:
 * Users of unmanaged extensions now have access to Cypher ExecutionEngine
 * Expose node degree in REST API
 
-2.1.5
------
+Backup:
+* Fixes an issue with backup, where it could happen that the backup
+  would not be initialized with the proper last txid which could make
+  the store inappropriate for use in HA
+
+HA:
+* Fixes issue where if the master lost contact with a majority of slaves
+  and subsequently contact was restored, the master instance would not
+  resume its role
+
+###2.1.5
 Cypher:
 * Solves shortest path end points when they are missing
 * Removes eager loading of data for OPTIONAL MATCH
@@ -105,8 +131,58 @@ Consistency checker:
 * Added a consistency check for duplicate property names in a given
   node/relationship's property chain
 
-2.1.4
------
+Cluster:
+* Fixes issue where the lowest numbered instance would fail
+  to leave and rejoin the cluster, if it was not master
+  before leaving
+
+HA:
+* Adds the ability for an instance state change to SLAVE can
+  be cancelled by appropriate events. This solves problems
+  with occasional high state switch times and potentially
+  instances failing to join
+* Fixes consistency issues with the state reported by
+  the HA bean. Now there will be no incompatible roles
+  reported in the JMX console for a particular instance
+
+###1.9.9
+Kernel:
+* Fixes issue in ReferenceCache which could lead to excessive
+  memory usage
+* Fixes potential ommission of relationships of a node when
+  transactions that affect them are rolled back
+* Fixes potential lock leak issue with the Lock Manager
+  component
+* Store files now no longer expand beyond what's necessary
+  during shutdown and no longer contain spans of zeroe'd
+  records
+* Solves issue with excessive number of Remove commands in
+  the lucene logs, caused by having auto indexing enabled
+  and changing properties
+* Auto indexing no longer attempts to remove properties that
+  have been removed from the configuration as candidates for
+  autoindexing
+* Fixes issue where an exception during shutdown could lead
+  to recovery not completing properly on next restart
+
+Server:
+* Ensure transactional endpoint responds with an https location for https
+  calls.
+
+Graph Algo:
+* Ability to return paths with diminishing cost from Dijkstra/Traversal AStar
+
+Cypher:
+* Adds UNWIND
+* Fixes problem where predicates are evaluated wrongly in NOT
+* Fixes problem when WITH introduces a symbol that shadows an existing identifier
+
+Cluster:
+* Fixes issue where responses to learn requests from cluster
+  members could lead to NullPointerExceptions after topology
+  changes
+
+###2.1.4
 Cypher:
 * Reduces memory usage for updating queries, in situations where eager loading of data is not necessary
 
@@ -130,8 +206,26 @@ Consistency check:
 UDC:
 * Disabling UDC through system properties now works as expected
 
-2.1.3
------
+HA:
+* Master switches now properly cancel slaves that are transitioning
+  to an obsolete master.
+* Fixes an issue where an instance would report, through JMX, invalid roles
+  for a cluster member
+* Transactions that perform no logical changes will now be properly identified as
+  read only
+* Instances in HA mode will now refuse to start on a store that needs to
+  be upgraded
+* Instances will now check, as part of the cluster join process, if another
+  instance has a store of the same version but upgraded from a store copy
+  that had different transaction count, preventing the possibility of
+  binary incompatible stores participating in the same cluster
+* Starting a HA cluster on an upgraded store will now work as expected, due
+  to logs being upgraded as part of the store upgrade process
+
+Backup:
+* Command line tool no longer expects "-from" argument, but "-host" and "-port" instead
+
+###2.1.3
 Cypher:
 * Adds support for Octal literals (using a preceding 0, e.g. 03517)
 * Adds support for Hexadecimal literals (using a preceding 0x, e.g. 0xF0071E55)
@@ -152,8 +246,19 @@ Kernel:
 * Adds support for upgrading directly from 1.9 stores, in addition to the
   existing ability to upgrade from 2.0 stores.
 
-2.1.2
------
+HA:
+* Fixes a bug where instances could not join a cluster if their transaction log
+  files were not sufficiently recent.
+* Fixes a bug where a cluster instance could not participate in leader elections
+  after it had resurfaced from a crash.
+* Fixes a bug that could lead to constraints suddenly missing their associated
+  indexes after a mode switch in HA.
+* Fixes a data race bug in the Enterprise (Forseti) LockManager, that could lead
+  to transactions mistakenly failing with IllegalStateExceptions.
+* Fixes a bug in the Enterprise (Forseti) LockManager where explicit shared
+  locks could not be properly upgraded to exclusive locks.
+
+###2.1.2
 Cypher:
 * Allow Cypher to use indexes to solve IN queries
 
@@ -170,29 +275,22 @@ Server:
 Browser:
 * Relaxes heartbeat to server
 
-2.1.0
------
-Kernel:
-* Fixes issue in ReferenceCache which could lead to excessive
-  memory usage
-* Fixes potential ommission of relationships of a node when
-  transactions that affect them are rolled back
-* Fixes potential lock leak issue with the Lock Manager
-  component
-* Store files now no longer expand beyond what's necessary
-  during shutdown and no longer contain spans of zeroe'd
-  records
-* Solves issue with excessive number of Remove commands in
-  the lucene logs, caused by having auto indexing enabled
-  and changing properties.
-* Auto indexing no longer attempts to remove properties that
-  have been removed from the configuration as candidates for
-  autoindexing
-* Fixes issue where an exception during shutdown could lead
-  to recovery not completing properly on next restart
+Consistency Checker:
+* Consistency checks on non-constraint indexes is significantly
+  faster
 
-1.9.8
------
+HA:
+* Fixes issue with Forseti lock manager, which could miss grabbing
+  locks under a race condition
+* Update puller on master no longer tries to pull updates
+  from itself
+
+
+Backup:
+* Backup script now exits with error if consistency
+  check after full backup reveals errors
+
+###1.9.8
 Kernel:
 * Fixes potential leak of transaction state in entity locks that could
   lead to excess GC activity
@@ -211,26 +309,18 @@ Kernel:
   store, allowing extraction of transactions without requiring
   new transactions to happen
 
-Server:
-* Ensure transactional endpoint responds with an https location for https
-  calls.
+Cluster:
+* Adds version marking in election results, solving problems with
+  incorrect election outcomes and instances failing to join the cluster
+* Slave only instances will not become coordinators under any
+  circumstances
 
-Graph Algo:
-* Ability to return paths with diminishing cost from Dijkstra/Traversal AStar
-
-Cypher:
-* Adds UNWIND
-* Fixes problem where predicates are evaluated wrongly in NOT
-* Fixes problem when WITH introduces a symbol that shadows an existing identifier
-
-2.1.0-RC2
----------
+###2.1.0-RC2
 Kernel:
 * Fixes issue where store upgrade could leave relationship ids to be reused by
   subsequent usage of the database
 
-2.1.0-RC1
----------
+###2.1.0-RC1
 Kernel:
 * The traversal framework can now take Iterable<Node> as starting points
 * The Iterable returned from getRelationships(...) can now be iterated more than once
@@ -244,6 +334,13 @@ Kernel:
   of other existing indexes
 * Fixes a bug where old transaction log files could prevent the database from upgrading to a newer version
 
+HA:
+* Add support for rolling upgrades from 2.0.1 or greater (2.0 is not supported)
+* Fixes a bug where slave_only instances could participate in, and win, leader elections
+
+Cluster:
+* Fixes a number of issues when multiple leader elections are in flight concurrently
+
 Cypher:
 * To the new planner, added:
   - Select or SemiApply
@@ -255,8 +352,7 @@ Cypher:
   - SortLimit
 * New planner is disabled by default
 
-2.1.0-M02
----------
+###2.1.0-M02
 Kernel:
 * Widens recoverable failure scenarios for schema indexes
 * Fix for recovery of schema changes in the case of 2PC transactions
@@ -264,6 +360,16 @@ Kernel:
 * Reduce synchronization in createTranasction path
 * Made transaction service more resilient to user code leaking transactions.
 * Performance improvements for upgrade process.
+* Introduce new Locks API, and the Forseti lock manager
+
+HA:
+* Clarify the error message for when releasing locks claim prior to a master-switch
+* Reduce network overhead of locking in HA
+* Fix of issue with state bookkeeping for reporting instance role
+
+Cluster:
+* Throttles debug output of clustering code in messages.log
+* Fix issue with cluster bricking if specific message lost when master leaves
 
 Cypher:
 * Add a new cost based planner
@@ -285,8 +391,7 @@ Cypher:
   - Named paths
 * Fix problem where LOAD CSV stops indexes from being used
 
-2.1.0-M01
----------
+###2.1.0-M01
 Cypher:
 * Add LOAD CSV
 * Add USING PERIODIC COMMIT
@@ -299,3 +404,13 @@ Kernel:
 * Relationship chains are now split by type and direction. Disk storage format changes, requires an upgrade.
 * Fixes an issue with tx log reading in damaged log files
 * Adds support for labels in transaction event handlers
+
+Cluster:
+* Solves issue with join denied when restarting a failed instance before it times out on the master.
+* Instances will now not form clusters on startup unless they managed to contact
+  every other instance in initial_hosts setting.
+
+=======
+HA:
+* Slaves will now fall back to a full store copy if the master misses
+  logs old enough to serve inremental updates on join

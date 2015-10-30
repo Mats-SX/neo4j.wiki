@@ -1,13 +1,11 @@
-2.2.7
------
+###2.2.7
 Cypher:
 * Setting dbms.cypher.statistics_divergence_threshold=1.0 disables replanning
   for all non-schema changing updates.
 * Fixes #5631 - MERGE with multiple labels with uniqueness constraints
 * Fixed issue around aggregation and literal maps
 
-2.2.6
------
+###2.2.6
 Cypher:
 * Fixes #5336 - Properly handle matching on multiple labels
 * Fixes #5195 - USING INDEX hints breaks some queries
@@ -51,8 +49,7 @@ Import Tool:
 Shell:
 * Local database instance will be shutdown after command execution
 
-2.2.5
------
+###2.2.5
 Csv:
 * Detects and uses BOM (byte-order mark) headers in input streams
 
@@ -83,15 +80,13 @@ Kernel:
 Consistency Checker:
 * Can now run with consistency_check_graph=false
 
-
 Lucene Index:
 * Fixes an issue where a race could lead to skipped entries from the lucene index
 
 Import Tool:
 * No longer ignores --multiline-field option
 
-2.2.4
------
+###2.2.4
 Cypher:
 * DbHits for property lookups reduced to one per lookup
 * Identifiers are properly exposed in nested foreach clauses
@@ -116,8 +111,7 @@ Import tool:
 * Empty files are now handled gracefully and no longer infinitely loop
 * Multiline fields are now enabled by default
 
-2.2.3
------
+###2.2.3
 Browser:
 * Displays security policies from the database server
 
@@ -164,8 +158,7 @@ Server:
 * Updated jersey-servlet dependency to version 1.19
 * Server configuration is now visible via JMX and in extension via the REST API
 
-2.2.2
------
+###2.2.2
 General:
 * Added support for Java 8
 
@@ -225,8 +218,7 @@ Lucene index:
   potentially containing all ids returned in the query, now it will only contain ids from transaction state.
 * Faster recovery of legacy lucene indexes, due to batching of transactions.
 
-2.2.1
------
+###2.2.1
 Cypher:
 * NOTE: Support for Cypher version 2.0 and 2.1 will be removed in Neo4j 2.3
 
@@ -263,8 +255,7 @@ Server:
 * HTTP responses containing errors in the form of server stack traces now do so
   using the key 'stackTrace' as opposed to 'stacktrace'
 
-2.2.0
------
+###2.2.0
 Browser:
 * No longer rendering tables when objects are empty
 * Added ':help' option to show list of available commands
@@ -311,8 +302,8 @@ Desktop:
 * Added button to launch command prompt with shell scripts for
   Neo4jShell and Neo4jImport available.
 
-2.2.0-RC1
----------
+
+###2.2.0-RC1
 Kernel:
 * Fixed race condition where constraint index would be made available before it was actually ready.
 * Import tool allows user to specify a threshold of failed relationships (due to a missing node) to
@@ -346,8 +337,7 @@ CSV:
 * CSV reading code now aware of source information for better error reporting
 * Improved performance around reading of CSV files
 
-2.2.0-M04
----------
+###2.2.0-M04
 Kernel:
 * Default logical log rotation threshold is now 250Mb, minimum 1Mb
 * Import tool optimizations and a fixed Windows-specific memory issue around reading large files
@@ -382,8 +372,7 @@ Browser:
 Consistency checker:
 * Fixes an issue where two different values in a constraint index would be wrongly reported as duplicates
 
-2.2.0-M03
----------
+###2.2.0-M03
 Move OS X *.plist files to system/resources
 
 Kernel:
@@ -421,8 +410,7 @@ CSV:
 * CSV now parses quoted-empty-fields as empty strings and unquoted-empty-fields as null
 * Adds ability to specify disjoint id groups in import tool
 
-2.2.0-M01
----------
+###2.2.0-M01
 Kernel:
 * Configuration for store memory mapping values is now changed to be a
   single value that is shared across all stores

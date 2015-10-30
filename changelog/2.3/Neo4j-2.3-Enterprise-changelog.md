@@ -1,17 +1,14 @@
-2.3.1
------
+###2.3.1
 
 Cypher:
 * Allow exists() to accept maps, enabling IS NOT NULL to work with LOAD CSV
 
-2.3.0
------
+###2.3.0
 
 Cypher:
 * Fixes #5653 - Reverted eagerness changes
 
-2.3.0-RC1
------
+###2.3.0-RC1
 
 Browser:
 * New drawer for :config settings
@@ -83,8 +80,7 @@ Query-logging:
   - dbms.querylog.rotation.threshold: Specifies at which file size the query log will auto-rotate
   - dbms.querylog.max_archives: Specifies maximum number of history files to keep
 
-2.3.0-M03
------
+###2.3.0-M03
 
 Cluster:
 * Fixes bad assumption about all messages containing instance ID
@@ -150,8 +146,7 @@ Browser:
 * When disconnected from database, check for connection every two seconds
 * Show server edition on :play start frame
 
-2.3.0-M02
------
+###2.3.0-M02
 
 Cypher:
 * Removed support for Cypher version 2.0 and 2.1, as announced
@@ -172,8 +167,7 @@ Browser:
 * Code view of Cypher request frames. It displays info about the frame requests
   made to the REST API.
 
-2.3.0-M01
------
+###2.3.0-M01
 
 Cypher:
 * Added new warning mechanism. The first supported warning is generated for queries that contain a potentially
