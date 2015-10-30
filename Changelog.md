@@ -8,14 +8,14 @@ Under development
 
 Latest releases
 ----
-* [Neo4j 2.3 - Enterprise](Neo4j-2.3-Enterprise-changelog)
-* [Neo4j 2.3 - Advanced](Neo4j-2.3-Advanced-changelog)
-* [Neo4j 2.3 - Community](Neo4j-2.3-Community-changelog)
+* [[Neo4j 2.3 - Enterprise|Neo4j-2.3-Enterprise-changelog]]
+* [[Neo4j 2.3 - Advanced|Neo4j-2.3-Advanced-changelog]]
+* [[Neo4j 2.3 - Community|Neo4j-2.3-Community-changelog]]
 
 Older releases
 ----
-* [Neo4j 2.2](Neo4j-2.2-changelogs)
-* [Neo4j 2.1](Neo4j-2.1-changelogs)
-* [Neo4j 2.0](Neo4j-2.0-changelogs)
-* [Neo4j 1.9](Neo4j-1.9-changelogs)
-* [Older Neo4j versions](Neo4j-pre-1.9-changelogs)
+* [[Neo4j 2.2|Neo4j-2.2-changelogs]]
+* [[Neo4j 2.1|Neo4j-2.1-changelogs]]
+* [[Neo4j 2.0|Neo4j-2.0-changelogs]]
+* [[Neo4j 1.9|Neo4j-1.9-changelogs]]
+* [[Older Neo4j versions|Neo4j-pre-1.9-changelogs]]

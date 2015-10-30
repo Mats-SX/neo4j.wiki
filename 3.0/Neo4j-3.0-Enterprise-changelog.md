@@ -3,4 +3,4 @@
 
 Cypher:
 * Improved performance for counting queries by utilizing the counts store
-  * [#5506](https://github.com/neo4j/neo4j/pull/5506)
+  * [[#5506|https://github.com/neo4j/neo4j/pull/5506]]
