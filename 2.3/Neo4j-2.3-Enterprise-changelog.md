@@ -1,5 +1,17 @@
+2.3.1
+-----
+
+Cypher:
+* Allow exists() to accept maps, enabling IS NOT NULL to work with LOAD CSV
+
+2.3.0
+-----
+
+Cypher:
+* Fixes #5653 - Reverted eagerness changes
+
 2.3.0-RC1
----------
+-----
 
 Browser:
 * New drawer for :config settings
@@ -9,7 +21,8 @@ Browser:
   (feature only active in Enterprise Edition)
 
 Consistency-checker:
-* Redesign of record access pattern and added parallelization for faster and more scalable consistency checker. The previous behaviour can still be had by adding --experimental=false
+* Redesign of record access pattern and added parallelization for faster and more scalable
+  consistency checker. The previous behaviour can still be had by adding --experimental=false
 
 Cypher:
 * Fixed a MergeInto bug so that the direction of the relationship is considered when creating relationships
@@ -71,7 +84,7 @@ Query-logging:
   - dbms.querylog.max_archives: Specifies maximum number of history files to keep
 
 2.3.0-M03
----------
+-----
 
 Cluster:
 * Fixes bad assumption about all messages containing instance ID
@@ -138,7 +151,7 @@ Browser:
 * Show server edition on :play start frame
 
 2.3.0-M02
----------
+-----
 
 Cypher:
 * Removed support for Cypher version 2.0 and 2.1, as announced
@@ -160,7 +173,7 @@ Browser:
   made to the REST API.
 
 2.3.0-M01
----------
+-----
 
 Cypher:
 * Added new warning mechanism. The first supported warning is generated for queries that contain a potentially
