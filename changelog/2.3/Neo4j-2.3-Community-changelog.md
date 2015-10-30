@@ -1,14 +1,17 @@
 ###2.3.1
+######Not yet released
 
 Cypher:
 * Allow exists() to accept maps, enabling IS NOT NULL to work with LOAD CSV
 
 ###2.3.0
+######Includes all changes from [[2.2.6|Neo4j-2.2-Community-changelog#226]]
 
 Cypher:
 * Fixes #5653 - Reverted eagerness changes
 
 ###2.3.0-RC1
+######Includes all changes from [[2.2.6|Neo4j-2.2-Community-changelog#226]]
 
 Browser:
 * New drawer for :config settings
@@ -63,6 +66,7 @@ Packaging:
   in the online manual
 
 ###2.3.0-M03
+######Includes all changes from [[2.2.5|Neo4j-2.2-Community-changelog#225]]
 
 Cypher:
 * Allow arbitrary expressions for URL in LOAD CSV
@@ -121,6 +125,7 @@ Browser:
 * Show server edition on :play start frame
 
 ###2.3.0-M02
+######Includes all changes from [[2.2.2|Neo4j-2.2-Community-changelog#222]]
 
 Cypher:
 * Removed support for Cypher version 2.0 and 2.1, as announced
@@ -142,6 +147,7 @@ Browser:
   made to the REST API.
 
 ###2.3.0-M01
+######Includes all changes from [[2.2.1|Neo4j-2.2-Community-changelog#221]]
 
 Cypher:
 * Added new warning mechanism. The first supported warning is generated for queries that contain a potentially

@@ -1,4 +1,6 @@
 ###2.1.8
+######Includes all changes from [[2.0.4|Neo4j-2.0-Community-changelog#204]]
+
 Kernel:
 * Fixes an issue in the batch inserter, where writing multiple labels would not
   sort them correctly, and writing the same label twice could introduce

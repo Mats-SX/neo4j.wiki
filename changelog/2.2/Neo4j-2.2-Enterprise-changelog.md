@@ -1,4 +1,5 @@
 ###2.2.7
+######Not yet released
 Cypher:
 * Setting dbms.cypher.statistics_divergence_threshold=1.0 disables replanning
   for all non-schema changing updates.
@@ -6,6 +7,7 @@ Cypher:
 * Fixed issue around aggregation and literal maps
 
 ###2.2.6
+######Includes all changes from [[2.1.8|Neo4j-2.1-Enterprise-changelog#218]]
 Cypher:
 * Fixes #5336 - Properly handle matching on multiple labels
 * Fixes #5195 - USING INDEX hints breaks some queries
@@ -71,6 +73,7 @@ Cluster:
   failure and rejoin would still leave the cluster without master.
 
 ###2.2.5
+######Includes all changes from [[2.1.8|Neo4j-2.1-Enterprise-changelog#218]]
 Csv:
 * Detects and uses BOM (byte-order mark) headers in input streams
 
@@ -118,6 +121,7 @@ Backup:
   issue where deleted records in a restored database could end up being reused
 
 ###2.2.4
+######Includes all changes from [[2.1.8|Neo4j-2.1-Enterprise-changelog#218]]
 Cypher:
 * DbHits for property lookups reduced to one per lookup
 * Identifiers are properly exposed in nested foreach clauses
@@ -143,6 +147,7 @@ Import tool:
 * Multiline fields are now enabled by default
 
 ###2.2.3
+######Includes all changes from [[2.1.8|Neo4j-2.1-Enterprise-changelog#218]]
 Browser:
 * Displays security policies from the database server
 * Optionally disconnect from server after period of mouse and keyboard inactivity
@@ -194,6 +199,7 @@ Server:
 * Server configuration is now visible via JMX and in extension via the REST API
 
 ###2.2.2
+######Includes all changes from [[2.1.8|Neo4j-2.1-Enterprise-changelog#218]]
 General:
 * Added support for Java 8
 
@@ -263,6 +269,7 @@ HA:
 * Aborts attempt to join cluster on recognizing foreign store, instead of forever trying and failing.
 
 ###2.2.1
+######Includes all changes from [[2.1.7|Neo4j-2.1-Enterprise-changelog#217]]
 Cypher:
 * NOTE: Support for Cypher version 2.0 and 2.1 will be removed in Neo4j 2.3
 
@@ -304,6 +311,7 @@ HA:
 * Properly resets the "health" state after a kernel panic has been handled
 
 ###2.2.0
+######Includes all changes from [[2.1.7|Neo4j-2.1-Enterprise-changelog#217]]
 Browser:
 * No longer rendering tables when objects are empty
 * Added ':help' option to show list of available commands
@@ -355,6 +363,7 @@ Backup:
   all transaction logs
 
 ###2.2.0-RC1
+######Includes all changes from [[2.1.7|Neo4j-2.1-Enterprise-changelog#217]]
 Kernel:
 * Fixed race condition where constraint index would be made available before it was actually ready.
 * Import tool allows user to specify a threshold of failed relationships (due to a missing node) to
@@ -393,6 +402,7 @@ HA:
 * Ensure all responses from remote calls are properly closed
 
 ###2.2.0-M04
+######Includes all changes from [[2.1.7|Neo4j-2.1-Enterprise-changelog#217]]
 Kernel:
 * Default logical log rotation threshold is now 250Mb, minimum 1Mb
 * Import tool optimizations and a fixed Windows-specific memory issue around reading large files

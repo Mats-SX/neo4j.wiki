@@ -15,7 +15,7 @@ All other changelog statements are assumed to exist in all three editions.
 See the example below for reference:
 
 ###2.3.4
-######Includes all changes from [[2.2.6|Fake-changelog#2.2.6]]
+######Includes all changes from [[2.2.6|Fake-changelog#226]]
 Cypher:
 * A standard bugfix changelog statement
 * Fixes [#1234](broken-link) -- Summary of reported issue
@@ -26,7 +26,7 @@ Kernel:
 * Another standard bugfix changelog statement
 
 ###2.3.3
-######Includes all changes from [[2.2.4|Fake-changelog#2.2.4]]
+######Includes all changes from [[2.2.4|Fake-changelog#224]]
 Server:
 * An older change
   * This change does not apply to later minor releases
