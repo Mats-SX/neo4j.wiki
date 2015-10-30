@@ -3,4 +3,4 @@
 * [Website](http://neo4j.com/)
 * [Wiki home](./Home)
 * [Job openings](./Jobs)
-* [Changelog](https://github.com/neo4j/neo4j/wiki/Changelog)
+* [Changelog](./Changelog)
