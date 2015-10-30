@@ -18,3 +18,4 @@ Older releases
 * [Neo4j 2.1](https://github.com/neo4j/neo4j/wiki/Neo4j-2.1-changelogs)
 * [Neo4j 2.0](https://github.com/neo4j/neo4j/wiki/Neo4j-2.0-changelogs)
 * [Neo4j 1.9](https://github.com/neo4j/neo4j/wiki/Neo4j-1.9-changelogs)
+* [Older Neo4j versions](https://github.com/neo4j/neo4j/wiki/Neo4j-pre-1.9-changelogs)
